@@ -1,0 +1,32 @@
+[
+  [
+    "librsvg-2.61.3.tar.xz",
+    "https://download.gnome.org/sources/librsvg/2.61/librsvg-2.61.3.tar.xz",
+    "a56d2c80d744ad2f2718f85df466fe71d24ff1f9bc3e5ef588bde4d7e87815f2"
+  ],
+  [
+    "poppler-25.12.0.tar.xz",
+    "https://poppler.freedesktop.org/poppler-25.12.0.tar.xz",
+    "c18b40eb36b1a0c5b86e29ca054bf0770304583da4f2cdd42fe86eca6a20de48"
+  ],
+  [
+    "cairo-1.18.4.tar.xz",
+    "https://www.cairographics.org/releases/cairo-1.18.4.tar.xz",
+    "445ed8208a6e4823de1226a74ca319d3600e83f6369f99b14265006599c32ccb"
+  ],
+  [
+    "glib-2.86.3.tar.xz",
+    "https://download.gnome.org/sources/glib/2.86/glib-2.86.3.tar.xz",
+    "b3211d8d34b9df5dca05787ef0ad5d7ca75dec998b970e1aab0001d229977c65"
+  ],
+  [
+    "pango-1.56.4.tar.xz",
+    "https://download.gnome.org/sources/pango/1.56/pango-1.56.4.tar.xz",
+    "17065e2fcc5f5a5bdbffc884c956bfc7c451a96e8c4fb2f8ad837c6413cb5a01"
+  ],
+  [
+    "gdk-pixbuf-2.44.4.tar.xz",
+    "https://download.gnome.org/sources/gdk-pixbuf/2.44/gdk-pixbuf-2.44.4.tar.xz",
+    "93a1aac3f1427ae73457397582a2c38d049638a801788ccbd5f48ca607bdbd17"
+  ]
+]

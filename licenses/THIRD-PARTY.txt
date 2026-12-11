@@ -1,0 +1,49 @@
+ImageConverter 1.0
+
+Application C# sources: AGPL-3.0-or-later; complete source and build script in ../source.
+Ghostscript 10.08.0: Artifex Software, Inc., AGPL-3.0-or-later.
+The original Microsoft Visual C++ runtime files remain under Microsoft's redistributable license.
+
+SVG/PDF vector rendering uses selected, unmodified native libraries from the official
+Inkscape 1.4.4 Windows x64 distribution (not the Inkscape editor executable).
+Inkscape-distribution/ preserves the upstream notices and common license texts.
+Native library authors retain their respective copyrights and licenses.
+
+Main components and sources:
+  librsvg 2.61.3 — LGPL-2.1-or-later — https://gitlab.gnome.org/GNOME/librsvg
+  Cairo 1.18.4 — LGPL-2.1-or-later OR MPL-1.1 — https://cairographics.org/
+  Poppler 25.12.0 — GPL-2.0-or-later — https://poppler.freedesktop.org/
+  GLib 2.86.3, GdkPixbuf 2.44.4, Pango 1.56.4 — LGPL-2.1-or-later — https://gitlab.gnome.org/GNOME
+  HarfBuzz 12.2.0 — MIT — https://github.com/harfbuzz/harfbuzz
+  FreeType 2.14.1 — FreeType License OR GPL-2.0-or-later — https://freetype.org/
+  Fontconfig 2.17.1 — MIT-style — https://gitlab.freedesktop.org/fontconfig/fontconfig
+
+Transitive components (preserved original DLL names; see engine-SHA256.txt):
+  Brotli, bzip2, Cairo-GObject, curl 8.17.0, datrie, libdeflate, Expat, libffi,
+  FriBidi, GCC runtime (with runtime exception), Graphite2, iconv 1.18,
+  gettext 0.26, idn2, JBIG, libjpeg-turbo, LittleCMS2, Lerc, liblzma 5.8.1,
+  nghttp2 1.68.0, nghttp3, ngtcp2, Mozilla NSPR 4.35 / NSS 3.119.1,
+  OpenJPEG, OpenSSL 3.6.0, PCRE2, Pixman, libpng 1.6.53, libpsl,
+  libssh2 1.11.1, libthai, libtiff 4.7.1, libunistring 1.3, libwebp,
+  mingw-w64 winpthreads, libxml2 2.15.1, zlib, Zstandard, poppler-data.
+  These retain their upstream GPL/LGPL/MPL/Apache/BSD/MIT/Zlib/Unicode licenses,
+  as applicable; they are not relicensed by this application.
+  Several bundled Ghostscript third-party notices also cover projects shared
+  with this dependency set; the corresponding upstream notices are retained.
+
+Binary provenance:
+https://media.inkscape.org/dl/resources/file/inkscape-1.4.4_2026-05-05_dcaf3e7-x64_mHK170m.7z
+SHA256 c4dbd64a92628abe7d7316c43f9325396e4d48417866027ee3d993d4f5b54c6a
+Official upstream source distribution:
+https://media.inkscape.org/dl/resources/file/inkscape-1.4.4.tar.xz
+SHA256 bbce5753a1e08b871a5cf16c665eb060700aaab9a6a379dc63f4c4d9b3b8856e
+Windows dependency build recipes and upstream source locations:
+https://gitlab.com/inkscape/infra/inkscape-mingw-env
+https://github.com/msys2/MINGW-packages
+
+Major engine source archives are supplied separately in ../sources, beside the
+application directory. SOURCES.json records direct upstream URLs and SHA256 hashes.
+No upstream native library is modified. They can be replaced with compatible builds
+using the same ABI and DLL names in engine/render or engine/ghostscript.
+Generated images are not covered by the application's license merely because
+this tool created them. Original image and font rights remain with their owners.

@@ -1,0 +1,12 @@
+bin/
+obj/
+build/
+dist/
+model/
+*.user
+*.log
+settings.dat
+settings.json
+.env
+.env.*
+!*.exe.config
